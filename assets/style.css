@@ -1,0 +1,33 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+.card {
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-title {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.card-text {
+  color: #666;
+}
+
+.containers-row {
+    display: flex;
+    justify-content: center; /* Centra los contenedores horizontalmente */
+    gap: 20px;               /* Espacio entre los contenedores */
+    margin: 40px auto;
+}
+
+.logo {
+    width: 55px;
+    height: auto;
+    margin-bottom: 20px;
+}
